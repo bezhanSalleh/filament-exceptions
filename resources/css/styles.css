@@ -1,4 +1,17 @@
 @import 'tailwindcss';
+
+/*
+ * This stylesheet is inlined into Filament panel pages. Tailwind's default
+ * theme would redefine --font-sans/--default-font-family at :root and
+ * override the panel's configured font for the whole page, so do not emit
+ * the font variables; the panel theme provides them.
+ */
+@theme {
+    --font-sans: initial;
+    --font-serif: initial;
+    --default-font-family: initial;
+    --default-mono-font-family: initial;
+}
 @import 'tw-animate-css';
 @import 'tippy.js/dist/tippy.css';
 @import 'tippy.js/animations/shift-away.css';
